@@ -1,0 +1,6 @@
+{
+  "name": "G.trans",
+  "description": "A cinematic, scroll-driven web experience for G.trans, the universal AI-powered real-time translation network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
